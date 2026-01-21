@@ -1,17 +1,16 @@
-# ✍️ Atividades de Reforço e Prática
+# 🧠 Desafios de Lógica e Algoritmos (JavaScript)
 
-Este repositório contém uma coleção de exercícios e atividades práticas desenvolvidas durante o meu aprendizado em tecnologia. Aqui estão reunidos desafios de lógica, marcação e estilização que serviram de base para os meus projetos principais.
+Repositório dedicado ao aprimoramento constante do raciocínio lógico e resolução de problemas matemáticos e computacionais através do JavaScript.
 
-## 🎯 Objetivo
-Praticar exaustivamente os fundamentos do desenvolvimento web para garantir que a resolução de problemas ocorra de forma natural e eficiente no dia a dia técnico.
+### 🎯 Objetivo
+- Praticar a sintaxe moderna do ES6+.
+- Resolver desafios de plataformas como Beecrowd, HackerRank ou exercícios de formação.
+- Manter o "músculo" da programação sempre ativo.
 
-## 🛠️ Conteúdo do Repositório:
-- **Exercícios de Fixação**: HTML, CSS e JavaScript básico.
-- **Desafios de Lógica**: Algoritmos para treinar o raciocínio rápido.
-- **Testes de Componentes**: Pequenos experimentos de UI/UX.
-
-## 🚀 Por que isso é relevante?
-No suporte técnico, muitas vezes o problema está em um detalhe básico que foi ignorado. Ter praticado exaustivamente essas atividades me deu o "olho clínico" necessário para identificar erros de sintaxe ou de lógica simples que podem travar uma operação inteira de um cliente.
+### 🤝 Relevância Profissional
+Para um **Analista de Suporte**, a rapidez em entender um loop ou uma condicional é o que define a agilidade do atendimento. Este repositório é a prova dessa agilidade treinada.
 
 ---
-🔥 **Bruna Luiza** - Praticando hoje para ser referência amanhã.
+### 🤝 Contato Profissional
+- **LinkedIn:** [goncalvesbrunal](https://www.linkedin.com/in/goncalvesbrunal/)
+- **E-mail:** [brunaluiza.contat@gmail.com](mailto:brunaluiza.contat@gmail.com)
